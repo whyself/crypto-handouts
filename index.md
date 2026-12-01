@@ -4,7 +4,7 @@ layout: home
 hero:
   name: 密码学讲义
   text: 中文 · 交互式 · 原图全收录
-  tagline: 南京大学《密码学》课件整理，配交互演示，期中前 00–06 讲
+  tagline: 南京大学《密码学》课件整理，配交互演示，覆盖 00–09 讲
   actions:
     - theme: brand
       text: 从 00–01 讲开始
@@ -32,4 +32,13 @@ features:
   - title: 06 分组密码
     details: 工作模式、雪崩效应、SPN 与 Feistel 网络、DES / 3DES / AES。
     link: /lectures/06
+  - title: 07 消息认证
+    details: 消息完整性与 MAC 定义、基于 PRF 的定长 MAC、域扩展与 CBC-MAC、CCA 安全与认证加密。
+    link: /lectures/07
+  - title: 08 哈希函数及其应用
+    details: 密码学哈希与抗碰撞性、Merkle–Damgård 变换、Hash-and-MAC 与 HMAC、Merkle Tree 与生日攻击。
+    link: /lectures/08
+  - title: 09 单向函数与硬核谓词
+    details: 单向函数及其候选构造、硬核谓词与 Goldreich–Levin 定理、单向置换构造 PRG 与混合论证。
+    link: /lectures/09
 ---

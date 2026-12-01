@@ -20,7 +20,7 @@ export default defineConfig({
   description: '南京大学 · 密码学 · 中文交互式讲义',
   base: '/crypto-handouts/',
   cleanUrls: true,
-  srcExclude: ['AUTHORING.md', 'README.md'],
+  srcExclude: ['AUTHORING.md', 'README.md', 'print/**'],
   lastUpdated: true,
   markdown: {
     math: true,
@@ -68,6 +68,14 @@ export default defineConfig({
           { text: '04 流密码', link: '/lectures/04' },
           { text: '05 CPA 安全与伪随机函数', link: '/lectures/05' },
           { text: '06 分组密码', link: '/lectures/06' }
+        ]
+      },
+      {
+        text: '期中后',
+        items: [
+          { text: '07 消息认证', link: '/lectures/07' },
+          { text: '08 哈希函数及其应用', link: '/lectures/08' },
+          { text: '09 单向函数与硬核谓词', link: '/lectures/09' }
         ]
       }
     ],
