@@ -4,7 +4,7 @@ layout: home
 hero:
   name: 密码学讲义
   text: 中文 · 交互式 · 原图全收录
-  tagline: 南京大学《密码学》课件整理，配交互演示，覆盖 00–09 讲
+  tagline: 南京大学《密码学》课件整理，配交互演示，覆盖 00–13 讲
   actions:
     - theme: brand
       text: 从 00–01 讲开始
@@ -41,4 +41,19 @@ features:
   - title: 09 单向函数与硬核谓词
     details: 单向函数及其候选构造、硬核谓词与 Goldreich–Levin 定理、单向置换构造 PRG 与混合论证。
     link: /lectures/09
+  - title: 10a 数论与密码学困难度假设（上）
+    details: 整除与素数、裴蜀定理与扩展欧几里得算法、模算术与乘法逆元、群论基础、欧拉函数与费马–欧拉定理。
+    link: /lectures/10a
+  - title: 10b 数论与密码学困难度假设（下）
+    details: 群同构与中国剩余定理（CRT）、大整数分解与 RSA 假设、循环群与生成元、离散对数与 Diffie–Hellman（CDH / DDH）假设。
+    link: /lectures/10b
+  - title: 11 密钥管理与公钥加密变革
+    details: 私钥密码密钥管理困境、密钥分发中心（KDC）与 Needham–Schroeder 协议、Diffie–Hellman 密钥交换、DDH 规约与中间人攻击。
+    link: /lectures/11
+  - title: 12 公钥加密
+    details: 公钥加密定义与 EAV/CPA/CCA 安全、混合加密与 KEM/DEM 范式、El Gamal 加密、Plain RSA 隐患与 RSA-OAEP。
+    link: /lectures/12
+  - title: 13 数字签名机制
+    details: 数字签名与 MAC 对比、EUF-CMA 与 Hash-and-Sign、RSA-FDH、Schnorr 识别协议与 Fiat–Shamir 变换、数字证书与 PKI。
+    link: /lectures/13
 ---

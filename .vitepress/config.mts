@@ -75,7 +75,12 @@ export default defineConfig({
         items: [
           { text: '07 消息认证', link: '/lectures/07' },
           { text: '08 哈希函数及其应用', link: '/lectures/08' },
-          { text: '09 单向函数与硬核谓词', link: '/lectures/09' }
+          { text: '09 单向函数与硬核谓词', link: '/lectures/09' },
+          { text: '10a 数论与密码学困难度假设（上）', link: '/lectures/10a' },
+          { text: '10b 数论与密码学困难度假设（下）', link: '/lectures/10b' },
+          { text: '11 密钥管理与公钥加密变革', link: '/lectures/11' },
+          { text: '12 公钥加密', link: '/lectures/12' },
+          { text: '13 数字签名机制', link: '/lectures/13' }
         ]
       }
     ],
